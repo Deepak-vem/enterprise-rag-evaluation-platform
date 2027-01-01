@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enterprise-rag-evaluation-platform"
+version = "1.0.0"
+description = "A dependency-light retrieval-augmented generation evaluation toolkit for chunking documents, ranking passages, and measuring retrieval and answer-grounding quality."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Deepak Vemula"}]
+keywords = ["rag", "retrieval-augmented-generation", "llm-evaluation", "information-retrieval", "python", "mlops"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+enterprise-rag-evaluation-platform = "rag_eval.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Deepak-vem/enterprise-rag-evaluation-platform"
+Repository = "https://github.com/Deepak-vem/enterprise-rag-evaluation-platform"
+Issues = "https://github.com/Deepak-vem/enterprise-rag-evaluation-platform/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

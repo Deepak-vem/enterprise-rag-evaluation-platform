@@ -1,0 +1,11 @@
+services:
+  enterprise-rag-evaluation-platform:
+    build: .
+    image: enterprise-rag-evaluation-platform:latest
+    ports:
+      - "8000:8000"
+    environment:
+      ENTERPRISE_RAG_EVALUATION_PLATFORM_HOST: "0.0.0.0"
+      ENTERPRISE_RAG_EVALUATION_PLATFORM_PORT: "8000"
+      ENTERPRISE_RAG_EVALUATION_PLATFORM_LOG_LEVEL: "INFO"
+    restart: unless-stopped

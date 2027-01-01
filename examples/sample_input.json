@@ -1,0 +1,23 @@
+{
+  "documents": {
+    "policy": "Employees may work remotely three days per week with manager approval.",
+    "travel": "Travel expenses require manager approval before booking.",
+    "security": "Passwords must be rotated every 90 days and MFA is required."
+  },
+  "cases": [
+    {
+      "query": "remote work policy",
+      "relevant": [
+        "policy"
+      ],
+      "answer": "Employees may work remotely three days per week."
+    },
+    {
+      "query": "travel expense approval",
+      "relevant": [
+        "travel"
+      ]
+    }
+  ],
+  "top_k": 2
+}
